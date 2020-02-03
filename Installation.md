@@ -1,4 +1,3 @@
-#Installation
 **Logchain currently supports Debian, RHEL, and SUSE based linux distributions. Ubuntu versions >= 18.04 are recommended.**
 
 1. Clone this repository to a location of your choice:
