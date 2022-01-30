@@ -31,7 +31,7 @@ user@linux:~$ openssl req -x509 -sha256 -nodes -days 365 -newkey rsa:2048 -keyou
 
 For usage information, please refer to the Wiki page found [here](https://github.com/matamorphosis/Logchain/wiki/Usage)
 
-##Security Information
+## Security Information
 While Distributed Ledger Technology is considered to be a highly-secure solution for verifying the integrity of information, several security additions have been made to the tools in the Logchain solution. The development of aims to adhere to best security practices as a foundational component of the development. Including the API and database.
 
 Users are encouraged to scrutinise this application and raise issues, whether they are functional or security related.
